@@ -30,5 +30,5 @@ Aqui você pode escolher os recursos adicionais que deseja instalar (como pip, I
 
 7. Depois de fazer as seleções desejadas, clique em **"Next"** (Avançar) e aguarde a instalação ser concluída.  
 Após a instalação ser concluída, você pode abrir o prompt de comando (no Windows, pressione `Win + R`, digite `cmd` e pressione Enter)  
-e digitar `python` para verificar se o Python foi instalado corretamente, como fizemos inicialmente.
+e digitar "python" para verificar se o Python foi instalado corretamente, como fizemos inicialmente.
 
