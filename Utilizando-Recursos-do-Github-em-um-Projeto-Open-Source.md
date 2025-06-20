@@ -4,7 +4,7 @@
 
 1. Vamos verificar a versão do Python pelo CMD:
 
-2. No CMD Digite: ```python --version
+2. No CMD Digite: ```python --version```
 
 
 >>O retorno esperado para (caso) você tiver o python instalado, seria o nome e a versão: python3.11.2
