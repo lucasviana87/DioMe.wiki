@@ -7,9 +7,8 @@
 2. No CMD Digite: ```python --version
 
 
-> O retorno esperado para (caso) você tiver o python instalado, seria o nome e a versão: python3.11.2
+>>O retorno esperado para (caso) você tiver o python instalado, seria o nome e a versão: python3.11.2
 
----
 
 Caso contrário, vamos ver agora um passo a passo da instalação:
 
